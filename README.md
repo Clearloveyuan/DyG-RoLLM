@@ -26,7 +26,6 @@
 <p align="center">
   <img src="assets/framework.png" alt="Overview of DyG-RoLLM" width="96%">
 </p>
-<p align="center"><em>Overview of DyG-RoLLM.</em></p>
 
 ---
 
