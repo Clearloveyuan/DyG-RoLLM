@@ -1,0 +1,10 @@
+# Wikipedia (SNAP wiki-Elec). Build: bash scripts/build_datasets.sh wikipedia
+_base_: default.yaml
+data:
+  name: temporal
+  temporal_path: ./data/real/wp_T5_w4_g.txt
+  temporal_label_path: ./data/real/wp_T5_w4_g.snap.labels
+  temporal_num_snapshots: 5
+  temporal_window: 0.4
+  num_clusters: auto
+  k_estimate_runs: 20

@@ -1,0 +1,8 @@
+# EC-3K. Build: GEN=/path/to/generator bash scripts/build_datasets.sh ec3k
+_base_: default.yaml
+data:
+  name: snapshots
+  root: ./data/generated/ec3k
+  num_clusters: gt
+llm:
+  cluster_merge_candidates: 20

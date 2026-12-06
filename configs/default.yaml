@@ -1,0 +1,40 @@
+data:
+  cache_dir: ./cache
+  num_clusters: gt
+model:
+  hidden_dim: 512
+  role_dim: 128
+  comm_dim: 384
+  num_layers: 2
+  heads: 8
+  dropout: 0.2
+  tau_c: 0.1
+  tau_r: 0.5
+loss:
+  lambda1: 0.1
+  lambda2: 0.2
+  tau_conf: 0.8
+train:
+  epochs: 100
+  warmup_epochs: 10
+  align_epochs: 10
+  lr: 0.001
+  weight_decay: 0.0005
+  patience: 20
+  eval_every: 5
+  device: cuda
+  num_runs: 5
+llm:
+  model: gpt-4o
+  temperature: 0.3
+  budget_usd: 50
+  dry_run: false
+  start_epoch: 30
+  every: 20
+  max_rounds: 3
+  nodes_per_snapshot: 128
+  nodes_per_request: 8
+  alpha: 0.7
+  cluster_merge: sim
+eval:
+  refine: true
